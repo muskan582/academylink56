@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ce & Pe EduempireX | New Year 2026 Offer</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Poppins',sans-serif;background:linear-gradient(135deg,#020617,#0f172a);color:#fff;}
+.container{max-width:1200px;margin:auto;padding:70px 20px;}
+.hero{display:grid;grid-template-columns:1.3fr 1fr;gap:40px;align-items:center;}
+.badge{background:linear-gradient(90deg,#facc15,#22c55e);color:#000;padding:7px 14px;border-radius:50px;font-size:14px;font-weight:700;display:inline-block;}
+h1{font-size:46px;margin-top:12px;}
+h1 span{color:#38bdf8;}
+.subtext{color:#cbd5f5;font-size:18px;margin:15px 0 25px;}
+.offers li{list-style:none;font-size:17px;margin-bottom:10px;}
+.cta-btn{display:inline-block;margin-top:30px;padding:16px 36px;font-size:18px;font-weight:700;border-radius:40px;text-decoration:none;color:black;background:linear-gradient(90deg,#facc15,#22c55e,#0ea5e9);box-shadow:0 0 30px rgba(34,197,94,.8);animation:pulse 2s infinite;}
+@keyframes pulse{0%{box-shadow:0 0 15px rgba(34,197,94,.5)}50%{box-shadow:0 0 40px rgba(34,197,94,1)}100%{box-shadow:0 0 15px rgba(34,197,94,.5)}}
+.timer{margin-top:30px;background:#020617;padding:20px;border-radius:18px;border:1px solid #1f2937;text-align:center;}
+.time-box{display:inline-block;margin:0 8px;background:#020617;padding:12px 16px;border-radius:10px;min-width:70px;border:1px solid #38bdf8;}
+.time-box h2{color:#facc15;margin:0}
+.time-box p{font-size:12px;color:#cbd5f5;margin:0}
+.section{margin-top:80px;text-align:center;}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:25px;margin-top:40px;}
+.card{background:#020617;border:1px solid #1f2937;padding:30px;border-radius:18px;transition:.3s;}
+.card:hover{transform:translateY(-6px);box-shadow:0 0 30px rgba(250,204,21,.4);}
+.card h3{color:#facc15;margin-bottom:10px}
+footer{margin-top:80px;text-align:center;font-size:13px;color:#cbd5f5;}
+@media(max-width:900px){.hero{grid-template-columns:1fr}h1{font-size:36px}}
+</style>
+</head>
+<body>
+<div class="container">
+<div class="hero">
+<div>
+<div class="badge">🎉 HAPPY NEW YEAR OFFER 2026</div>
+<h1>Ce & Pe <span>EduempireX</span></h1>
+<p class="subtext">Learn the Stock Market the Smart Way — Structured, Risk-Aware & Beginner Friendly</p>
+<ul class="offers">
+<li>✅ 8–10 Premium Learning Calls FREE (15 Days)</li>
+<li>🔥 Flat 50% OFF on All Packages</li>
+<li>🤝 Join Our Growing Trading Community</li>
+</ul>
+<a href="https://t.me/CePeEduempireX_bot?start=free" class="cta-btn">JOIN FREE COMMUNITY</a>
+<div class="timer">
+<strong>⏳ Offer Ends In</strong><br><br>
+<div class="time-box"><h2 id="days">00</h2><p>Days</p></div>
+<div class="time-box"><h2 id="hours">00</h2><p>Hours</p></div>
+<div class="time-box"><h2 id="minutes">00</h2><p>Minutes</p></div>
+<div class="time-box"><h2 id="seconds">00</h2><p>Seconds</p></div>
+</div>
+</div>
+<div>
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS9XLixN0iaxLONawg4WvRSnG99R10dLinqWQ&s" style="width:100%;border-radius:24px;opacity:.95;">
+</div>
+</div>
+<div class="section">
+<h2>What You Will Learn</h2>
+<div class="cards">
+<div class="card"><h3>Nifty & BankNifty</h3><p>Understand levels, trends & market structure.</p></div>
+<div class="card"><h3>Market Education</h3><p>Logic-based analysis & real market learning.</p></div>
+<div class="card"><h3>Risk Awareness</h3><p>Discipline, psychology & capital protection.</p></div>
+</div>
+</div>
+<div class="section" id="join">
+<h2>Start Your Learning Journey Today</h2>
+<a href="https://t.me/CePeEduempireX_bot?start=free" class="cta-btn">JOIN FOR FREE</a>
+</div>
+<footer>
+<p>This is an educational service. We do not provide investment advice or guaranteed returns.</p>
+<p>© 2026 Ce & Pe EduempireX</p>
+</footer>
+</div>
+<script>
+const endDate = new Date("2026-01-15T23:59:59").getTime();
+setInterval(()=>{
+const now = new Date().getTime();
+const diff = endDate-now;
+if(diff<0)return;
+document.getElementById("days").innerText=Math.floor(diff/(1000*60*60*24));
+document.getElementById("hours").innerText=Math.floor((diff%(1000*60*60*24))/(1000*60*60));
+document.getElementById("minutes").innerText=Math.floor((diff%(1000*60*60))/(1000*60));
+document.getElementById("seconds").innerText=Math.floor((diff%(1000*60))/1000);
+},1000);
+</script>
+</body>
+</html>
